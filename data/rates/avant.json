@@ -1,16 +1,16 @@
 {
 	"lenderId": "avant",
-	"lastScrapedAt": "2026-12-10T08:11:54.493Z",
-	"lastUpdatedAt": "2026-11-10T16:04:23.839Z",
-	"ratesHash": "dd368dfca1c5e77a940fdb2bd11c1b35b06a72060ec5432a90af941868342fab",
+	"lastScrapedAt": "2026-12-11T08:10:31.599Z",
+	"lastUpdatedAt": "2026-12-11T08:10:31.599Z",
+	"ratesHash": "feae7bf0a1a4f4cefcc5a5aa3f5cbc3389b03768e184246dbead9563b3324c68",
 	"rates": [
 		{
 			"id": "avant-flex-80",
 			"name": "Flex Mortgage - LTV ≤80%",
 			"lenderId": "avant",
 			"type": "variable",
-			"rate": 4.13,
-			"apr": 4.23,
+			"rate": 4.21,
+			"apr": 4.32,
 			"minLtv": 0,
 			"maxLtv": 80,
 			"buyerTypes": [
@@ -25,8 +25,8 @@
 			"name": "Flex Mortgage - LTV ≤90%",
 			"lenderId": "avant",
 			"type": "variable",
-			"rate": 4.33,
-			"apr": 4.44,
+			"rate": 4.41,
+			"apr": 4.52,
 			"minLtv": 80,
 			"maxLtv": 90,
 			"buyerTypes": [

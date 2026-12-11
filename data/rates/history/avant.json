@@ -1823,6 +1823,30 @@
 					}
 				}
 			]
+		},
+		{
+			"timestamp": "2026-12-11T08:10:31.599Z",
+			"afterHash": "feae7bf0a1a4f4cefcc5a5aa3f5cbc3389b03768e184246dbead9563b3324c68",
+			"operations": [
+				{
+					"op": "update",
+					"id": "avant-flex-80",
+					"changes": {
+						"id": "avant-flex-80",
+						"rate": 4.21,
+						"apr": 4.32
+					}
+				},
+				{
+					"op": "update",
+					"id": "avant-flex-90",
+					"changes": {
+						"id": "avant-flex-90",
+						"rate": 4.41,
+						"apr": 4.52
+					}
+				}
+			]
 		}
 	]
 }
