@@ -2991,6 +2991,20 @@
 					}
 				}
 			]
+		},
+		{
+			"timestamp": "2026-12-17T08:09:02.966Z",
+			"afterHash": "9acdcffca944b50c926cf9bd4ee65a0dd36309ac8b39520bdcee9e46fb26f817",
+			"operations": [
+				{
+					"op": "update",
+					"id": "aib-btl-fixed-5yr",
+					"changes": {
+						"id": "aib-btl-fixed-5yr",
+						"apr": 6.68
+					}
+				}
+			]
 		}
 	]
 }
